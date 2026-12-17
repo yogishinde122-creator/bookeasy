@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: "Let customers book appointments online. Built for salons, classes, clinics and shops.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">{children}</body>
