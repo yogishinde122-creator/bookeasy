@@ -2,7 +2,7 @@
 
 Online booking for local businesses (salons, classes, clinics, cake shops). Customers pick a service and a time on a mobile-friendly page; the owner confirms or cancels from a dashboard.
 
-**Live demo:** _add your Vercel link here_ (public demo shop at `/b/glow-salon`)
+**Live demo:** (https://bookeasy-liard-seven.vercel.app)(public demo shop at `/b/glow-salon`)
 
 ## Features
 
